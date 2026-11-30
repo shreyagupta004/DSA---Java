@@ -1,7 +1,6 @@
 public class M_05_FindIntersectionPoint {
     public static void main(String[] args) {
         int arr1[] = {4,1,8,4,5};
-        int arr2[] = {5,6,1,8,4,5};
         Node head1 = convertArr2LL(arr1);
         Node shared = head1.next;
         Node head2 = new Node(5, new Node(6, shared));
