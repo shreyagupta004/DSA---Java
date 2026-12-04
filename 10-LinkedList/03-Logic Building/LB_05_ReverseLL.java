@@ -7,6 +7,7 @@ public class LB_05_ReverseLL {
     }
     //iterative approach--
     public static Node reverseLL(Node head){
+        
         Node temp = head;
         Node prev = null;
         while(temp != null){
