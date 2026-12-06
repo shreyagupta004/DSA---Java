@@ -14,6 +14,7 @@ public class LB_01_AddTwoNumInLL {
         Node curr = dummyNode;
         int carry = 0;
         while(t1 != null && t2 != null){
+            
             int sum = carry;
             if(t1 != null) sum = sum + t1.data;
             if(t2 != null) sum = sum + t2.data;
