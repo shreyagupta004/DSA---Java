@@ -8,13 +8,14 @@ public class LB_01_AddTwoNumInLL {
         print(res);
      }
     public static Node addTwoNum(Node head1, Node head2){
+        
         Node t1 = head1;
         Node t2 = head2;
         Node dummyNode = new Node(-1);
         Node curr = dummyNode;
         int carry = 0;
         while(t1 != null && t2 != null){
-            
+
             int sum = carry;
             if(t1 != null) sum = sum + t1.data;
             if(t2 != null) sum = sum + t2.data;
