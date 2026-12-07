@@ -6,6 +6,7 @@ public class H_02_RotateLL {
         print(head);
     }
     public static Node rotateLL(Node head, int k){
+        
         Node tail = head;
         int len = 1;
         while(tail.next != null){
