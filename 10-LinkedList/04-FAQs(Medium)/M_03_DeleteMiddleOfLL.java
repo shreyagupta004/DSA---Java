@@ -7,6 +7,7 @@ public class M_03_DeleteMiddleOfLL {
     }
     //optimal apperoach---
     public static Node deleteMiddleNode(Node head){
+        
         Node fast = head, slow = head;
         fast = fast.next.next;
         while(fast != null && fast.next.next != null){
