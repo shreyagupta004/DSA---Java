@@ -1,6 +1,30 @@
-public class DLL_02_CovertArrToDLL {
+class Node {
+    public int data;
+    public Node next;
+    public Node prev;
+    
+    public Node(int data, Node next, Node prev){
+        this.data = data;
+        this.next = next;
+        this.prev = prev;
+    }
+    public Node(int data, Node next){
+        this.data = data;
+        this.next = next;
+        this.prev = null;
+    }
+    public Node(int data){
+        this.data = data;
+        this.next = null;
+        this.prev = null;
+    }
+}
+
+public class Introduction {
     public static void main(String[] args) {
-        int arr[] = {2,1,4,6,3};
+        int arr[] = {1,5,2,7,9};
+        Node newNode = new Node(arr[3]);
+        System.out.println(newNode.data);
         Node head = convertArr2DLL(arr);
         head = insertAtHead(head, 100);
         print(head);
