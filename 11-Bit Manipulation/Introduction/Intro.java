@@ -9,22 +9,22 @@ public class Intro {
         System.out.println(result);
     }
     //convert decimal to binary--
-    public static String covert2Binary(int n){
-        String res = ""; 
-        while(n != 1) {
-            if(n % 2 == 1) res = res + "1";
-            else res += "0";
-            
-            n = n / 2;
+    public static String covert2Binary(int n) {
+        if (n == 0) return "0";
+
+        StringBuilder res = new StringBuilder();
+
+        while (n > 0) {
+            res.append(n % 2);
+            n /= 2;
         }
-        StringBuffer sb = new StringBuffer(res);
-        sb.reverse();
-        return res;
+
+        return res.reverse().toString();
     }
 
     //convert binary to decimal--
     public static int convert2decimal(String n) {
-        
+
         int num = 0;
         int p2 = 1;
 
