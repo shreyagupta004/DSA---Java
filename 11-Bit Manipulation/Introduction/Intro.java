@@ -18,7 +18,6 @@ public class Intro {
             res.append(n % 2);
             n /= 2;
         }
-
         return res.reverse().toString();
     }
 
