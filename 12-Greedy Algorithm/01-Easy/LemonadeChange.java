@@ -6,6 +6,7 @@ public class LemonadeChange {
         System.out.println(lemonade(bills));
     }
     public static boolean lemonade(int arr[]){
+        
         int five = 0, ten = 0;
         for(int i = 0; i < arr.length; i++){
             if(arr[i] == 5) five++;
