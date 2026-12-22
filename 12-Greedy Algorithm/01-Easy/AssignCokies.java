@@ -5,6 +5,7 @@ public class AssignCokies {
         System.out.println(asssignCokies(greed, s));
     }
     public static int asssignCokies(int[] greed, int[] s){
+        
         int n = greed.length, m = s.length;
         Arrays.sort(greed);
         Arrays.sort(s);
