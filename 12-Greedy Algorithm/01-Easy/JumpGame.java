@@ -4,6 +4,7 @@ public class JumpGame {
         System.out.println(game(nums));
     }
     public static boolean game(int nums[]){
+        
         int maxIdx = 0;
         for(int i = 0; i < nums.length; i++){
             if(i > maxIdx) return false;
