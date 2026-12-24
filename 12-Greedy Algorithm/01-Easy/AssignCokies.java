@@ -1,6 +1,7 @@
 import java.util.*;
 public class AssignCokies {
     public static void main(String[] args) {
+        
         int greed[] = {1,5,3,3,4}, s[] = {4,2,1,2,1,3};
         System.out.println(asssignCokies(greed, s));
     }
