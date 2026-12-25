@@ -2,6 +2,7 @@ public class Intro {
     public static void main(String[] args) {
         int n = 13;
         String ans = covert2Binary(n);
+        
         System.out.println(ans);
 
         String s = "10011";
