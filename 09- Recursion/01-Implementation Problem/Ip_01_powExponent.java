@@ -4,6 +4,7 @@ public class Ip_01_powExponent{
         System.out.println(pow(2, 10));
     }
     public static double pow(int x, int n){
+        
         long m = n;
         double ans = 1;
         if(n < 0) m = -m;
